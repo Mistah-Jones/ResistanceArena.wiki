@@ -1,11 +1,11 @@
-Author
+Author:
 	Christopher Jones
 
-Release Date
+Release Date:
 	12/13/2021
 
-Platforms
+Platforms:
 	Oculus Quest
 
-Website
+Website:
 	https://github.com/Mistah-Jones/ResistanceArena/
