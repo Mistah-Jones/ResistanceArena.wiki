@@ -1,4 +1,4 @@
-Here are 5 of what I consider to be the most important and noteworthy features of Resistance Arena
+Here are 5 of what I consider to be the most important and noteworthy features of Resistance Arena:
 
 
 1. An artificially intelligent algorithm that has been trained to recognize certain upper body exercises
