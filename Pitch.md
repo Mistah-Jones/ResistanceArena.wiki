@@ -16,4 +16,4 @@ Resistance Arena is a Unity VR exercise game designed to gamify resistance train
 
 # Demo Video
 
-[[https://drive.google.com/file]]
+[[https://drive.google.com/file/d/1m9__ZYgLjsHnNCw0w_iJwnKoo6cpj2fj/view]]
